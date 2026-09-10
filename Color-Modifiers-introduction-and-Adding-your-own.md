@@ -38,7 +38,7 @@ mod.Call(new object[4]
     ModifyColor
 });
 ```
-* `AddColorMod` is the mod.Call to Magic Dye.
+* `"AddColorMod"` is the mod.Call to Magic Dye.
 * `"Shifting Rainbow"` is the name that should appear in the Color Modifier lists of Magic Dye or the name the template uses when copied out.
 * `ModContent.ItemType<ShiftingRainbowDye>()` is the item this modifier is associated with. Currently is is required. 
 * `ModifyColor` is the function called on to modify colors. It doesn't need to be called `ModifyColor` but it does need to be structured the same as seen.
